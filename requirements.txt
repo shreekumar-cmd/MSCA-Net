@@ -1,0 +1,8 @@
+tensorflow==2.21.*      # profiler/CPU timing session reported in the paper; training ran on Colab and Kaggle (see Appendix A)
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python-headless
+joblib
+statsmodels

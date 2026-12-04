@@ -1,0 +1,50 @@
+model,seed,errors,paper,check,family,file
+MSCA-Net,42,352,352.0,OK,main,../../preds/MSCA-Net_s42_milled.npy
+MSCA-Net,43,448,448.0,OK,main,../../preds/MSCA-Net_s43_milled.npy
+MSCA-Net,44,223,223.0,OK,main,../../preds/MSCA-Net_s44_milled.npy
+CR_A7_FINAL_s42,42,941,,,baseline,results_ladder_holdout/../results_cr_a7/pred_milled75k_s42.npy
+DMC model (A7),42,275,275.0,OK,baseline,results_ladder_holdout/../preds/A7_s42_milled.npy
+DMC model (A7),43,544,544.0,OK,baseline,results_ladder_holdout/../preds/A7_s43_milled.npy
+DMC model (A7),44,288,288.0,OK,baseline,results_ladder_holdout/../preds/A7_s44_milled.npy
+EfficientNetV2B0_own,42,679,,,baseline,results_ladder_holdout/../preds/EfficientNetV2B0_own_s42_milled.npy
+MobileNetV2_own,42,1596,,,baseline,results_ladder_holdout/../preds/MobileNetV2_own_s42_milled.npy
+ResNet50 (saved),0,511,511.0,OK,baseline,results_ladder_holdout/../preds/saved_ResNet50_milled_probs.npy
+ResNet50_own,43,889,,,baseline,../../preds/ResNet50_own_s43_milled.npy
+ablation_a7,42,1030,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+ablation_a7_v2,42,489,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+ablation_cr_a7_v2,42,941,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+ablation_norm_only_v2,42,442,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+cr_effnet,42,658,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+cr_mnv2,42,1304,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+dfa_plus_castnorm,42,744,,,baseline,results_ladder_holdout/dfa_plus_castnorm_seed42/pred_milled75k_s42.npy
+mnv2_control,42,1247,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+real_control,42,448,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+real_control,43,391,,,baseline,results_ladder_holdout/../results/pred_milled75k_s43.npy
+real_control,44,429,,,baseline,results_ladder_holdout/../results/pred_milled75k_s44.npy
+real_pretrain,42,883,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+saved_runs,42,744,,,baseline,results_ladder_holdout/../results_dfa_plus_castnorm_20261118_185707/pred_milled75k_s42.npy
+small_cnn,42,622,,,baseline,results_ladder_holdout/small_cnn_seed42/pred_milled75k_s42.npy
+small_dfa,42,641,,,baseline,results_ladder_holdout/small_dfa_seed42/pred_milled75k_s42.npy
+vit_b16,42,356,,,baseline,results_ladder_holdout/../results/pred_milled75k_s42.npy
+A3,42,460,,,ablation,results_ladder_holdout/../preds/A3_s42_milled.npy
+A4,42,259,,,ablation,results_ladder_holdout/../preds/A4_s42_milled.npy
+A5,42,388,,,ablation,results_ladder_holdout/../preds/A5_s42_milled.npy
+A6,42,237,,,ablation,results_ladder_holdout/../preds/A6_s42_milled.npy
+MSCA_SK,42,240,,,ablation,results_ladder_holdout/../preds/MSCA_SK_s42_milled.npy
+MSCA_SK_partial,42,240,,,ablation,results_ladder_holdout/../preds/MSCA_SK_partial_s42_milled.npy
+mscaNoCtx,42,655,,,ablation,results_ladder_holdout/../msca_ablation/mscaNoCtx_s42_milled.npy
+mscaNoCtx,43,547,,,ablation,results_ladder_holdout/../msca_ablation/mscaNoCtx_s43_milled.npy
+mscaNoCtx,44,535,,,ablation,results_ladder_holdout/../msca_ablation/mscaNoCtx_s44_milled.npy
+mscaNoRef,42,400,,,ablation,results_ladder_holdout/../msca_ablation/mscaNoRef_s42_milled.npy
+mscaNoRef,43,754,,,ablation,results_ladder_holdout/../msca_ablation/mscaNoRef_s43_milled.npy
+noCross,42,348,,,ablation,results_ladder_holdout/../preds/noCross_s42_milled.npy
+noCtx,42,292,,,ablation,results_ladder_holdout/../preds/noCtx_s42_milled.npy
+noDMC_noCross,42,458,,,ablation,results_ladder_holdout/../preds/noDMC_noCross_s42_milled.npy
+noDMC_noCross,43,733,,,ablation,results_ladder_holdout/../preds/noDMC_noCross_s43_milled.npy
+noDMC_noCross,44,394,,,ablation,results_ladder_holdout/../preds/noDMC_noCross_s44_milled.npy
+noDMC_noCtx,42,655,,,ablation,results_ladder_holdout/../preds/noDMC_noCtx_s42_milled.npy
+noDMC_noCtx,43,547,,,ablation,results_ladder_holdout/../preds/noDMC_noCtx_s43_milled.npy
+noDMC_noCtx,44,535,,,ablation,results_ladder_holdout/../preds/noDMC_noCtx_s44_milled.npy
+noDMC_noRef,42,400,,,ablation,results_ladder_holdout/../preds/noDMC_noRef_s42_milled.npy
+noDMC_noRef,43,754,,,ablation,results_ladder_holdout/../preds/noDMC_noRef_s43_milled.npy
+noDMC_noRef,44,403,,,ablation,results_ladder_holdout/../preds/noDMC_noRef_s44_milled.npy
