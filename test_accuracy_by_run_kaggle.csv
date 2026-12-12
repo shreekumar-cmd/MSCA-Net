@@ -1,0 +1,10 @@
+model_kaggle_runs_test_accuracy_percent,seed42,seed43,seed44,mean,sd
+MSCA-Net,91.7,87.2,89.5,89.47,2.25
+ResNet50,89.7,88.9,89.0,89.2,0.44
+EfficientNetB0,88.1,88.5,89.2,88.6,0.56
+DenseNet121,87.9,88.0,88.3,88.07,0.21
+EfficientNetV2B0,87.4,88.4,88.3,88.03,0.55
+EfficientNetB0 FT,86.9,86.2,84.3,85.8,1.35
+BatchNorm CNN,86.4,86.7,82.6,85.23,2.29
+MobileNetV2,81.0,84.7,83.4,83.03,1.88
+EfficientNetV2B0 FT,88.7,87.6,88.7,88.33,0.64

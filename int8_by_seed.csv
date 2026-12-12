@@ -1,0 +1,4 @@
+seed,float_keras_errors,float_keras_acc,fp32_errors,fp32_acc,fp32_size_MB,fp32_lat_ms_thr1,fp32_lat_ms_thr2,int8_errors,int8_acc,int8_size_MB,int8_lat_ms_thr1,int8_lat_ms_thr2,int8_minus_float_points
+42,1,99.87,1,99.87,8.29,175.8,177.9,10,98.67,2.14,188.9,170.8,-1.2
+43,2,99.73,2,99.73,8.29,175.0,181.0,5,99.33,2.14,287.5,172.9,-0.4
+44,2,99.73,2,99.73,8.29,287.6,163.0,3,99.6,2.14,189.6,332.6,-0.13

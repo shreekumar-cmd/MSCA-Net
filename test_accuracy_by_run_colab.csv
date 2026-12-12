@@ -1,0 +1,4 @@
+model_colab_runs_test_accuracy_percent,seed42,seed43,seed44,mean
+MSCA-Net,92.1,88.3,88.6,89.67
+EfficientNetB0,88.4,88.5,88.4,88.43
+MobileNetV2,84.2,84.7,83.4,84.1

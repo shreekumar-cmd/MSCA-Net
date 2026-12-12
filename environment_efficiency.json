@@ -1,0 +1,9 @@
+{
+ "python": "3.13.18",
+ "tensorflow": "2.21.0",
+ "keras": "3.15.1",
+ "numpy": "2.4.6",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "cpu_info": "CPU(s):                                  2\nModel name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\nThread(s) per core:                      2\n               total        used        free      shared  buff/cache   available\nMem:           12975        1842        8571           2        2882       11133\n",
+ "gpus_visible": []
+}
